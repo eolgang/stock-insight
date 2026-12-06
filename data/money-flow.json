@@ -1,85 +1,85 @@
 {
   "schema_version": 1,
-  "as_of": "2026-11-29",
+  "as_of": "2026-12-06",
   "regime": {
     "label": "조정",
-    "note": "S&P 500은 추수감사절 주간 +5.60% 반등해 7,297.49(11/27)를 회복했으나 10/6 기록 종가(7,818.93) 대비 여전히 -6.67%로 조정 구간(-5~-15%) 유지. 나스닥은 YTD +3.85~4.8%로 플러스 복귀했고 코스피는 4,915.68(6월 고점 대비 -46.1%). 반면 HY 스프레드 372bp(11/24, 4일 연속 350bp 상회)로 크레딧 경계는 남아 있고 MMF($7.98조)도 사상 최대권 유지.",
+    "note": "S&P 500은 12/4 7,297.07(-0.01% 주간)로 10/6 기록 종가(7,818.93) 대비 여전히 -6.67% 조정 구간(-5~-15%) 유지. 코스피는 5,241.55(+6.63% 주간)로 반등했으나 12/4 하루 -5.01% 급락. HY 스프레드는 348bp(12/2)로 진정됐으나 MMF가 $8.08조로 사상 최고치를 경신했고 비트코인이 $43,212까지 급락해 위험회피 잔존.",
     "verdict": "조정",
-    "reason": "S&P 500 반등에도 10/6 고점 대비 -6.67%로 조정 구간 유지. HY 스프레드 372bp(4일 연속 350bp↑)·MMF 사상 최대권으로 추세 전환 미확인",
-    "basis_date": "2026-11-27"
+    "reason": "S&P 500이 10/6 고점 대비 -6.67%로 조정 구간을 벗어나지 못했고, MMF $8.08조 사상 최고 경신 및 크립토 급락으로 추세 전환 미확인",
+    "basis_date": "2026-12-05"
   },
   "assets": [
     {
       "name": "미국주식",
-      "flow_usd_or_krw": "+$74.8B",
-      "flow_value": 74800000000,
+      "flow_usd_or_krw": "+$9.96B",
+      "flow_value": 9959000000,
       "flow_unit": "USD",
       "flow_label": "순유입",
-      "flow_period": "2026-11-18 주 미국 주식형 ETF 주간 순설정 (ICI 11/24 발표; TD Securities 11/20 주 집계 +$27.2B)",
+      "flow_period": "2026-11-24 주 미국 주식형 ETF 주간 순설정 (ICI 12/1 발표; TD Securities 11월 월간 합산 +$177.6B)",
       "ytd_return": 6.4,
-      "ytd_return_label": "+6.40% (S&P 500 7,297.49, 2026-11-27)",
+      "ytd_return_label": "+6.40% (S&P 500 7,297.07, 2026-12-04)",
       "source_url": "https://www.ici.org/research/stats/etf_flows",
-      "note": "11/23~27 주 S&P 500 +5.60%·나스닥 +6.68%(24,129.50, YTD +3.85%)·다우 +5.46%(50,774.94)로 2008년 이후 최고 추수감사절 주간. VIX는 35.89→23.81 급락. 다만 S&P는 10/6 고점 대비 -6.67%로 아직 조정 구간."
+      "note": "11/30~12/4 주간 S&P 500 -0.01%·나스닥 +0.24%(24,186.78, YTD +4.07%)·다우 -0.03%(50,760.79). 목요일까지 반등했으나 12/4 엔비디아 10-Q 지연 보도로 -7.81% 급락하며 주간 상승분 반납. VIX 21.67."
     },
     {
       "name": "한국주식",
-      "flow_usd_or_krw": "-1,972억원",
-      "flow_value": -197200000000,
+      "flow_usd_or_krw": "+4.63조원",
+      "flow_value": 4633100000000,
       "flow_unit": "KRW",
-      "flow_label": "순유출",
-      "flow_period": "2026-11-23~27 코스피 외국인 주간 순매도 (11/27 하루 +1조1,299억 순매수 전환, 주간 기관 +2조4,846억·개인 -4조7억)",
-      "ytd_return": 14.1,
-      "ytd_return_label": "+14.06% (코스피 4,915.68, 2026-11-27 / 1월 2일 4,309.63 대비)",
-      "source_url": "https://jinsbrief.com/3005/",
-      "note": "11/27 코스피 +4.34%로 4,915.68(시총 4,030조 회복), 코스닥 +8.13%(708.99). 주간 코스피 +0.94%·코스닥 +9.81%. 외국인은 주중 11/25 -1.82조 매도 후 11/27 +1.13조(9/7 이후 최대)로 돌아섰고, 기관이 5거래일 연속 순매수(+2.48조)로 수급을 받침."
+      "flow_label": "순유입",
+      "flow_period": "2026-11-30~12-04 코스피 외국인 주간 순매수 (한국거래소; 기관 -1조1,786억·개인 -7조8,932억·기타법인 +4조4,969억)",
+      "ytd_return": 21.6,
+      "ytd_return_label": "+21.62% (코스피 5,241.55, 2026-12-04 / 1월 2일 4,309.63 대비)",
+      "source_url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2501159",
+      "note": "코스피 주간 +6.63%(코스닥 +0.34%, 711.39). 외국인이 월~목 나흘간 대거 순매수했으나 12/4 하루 -9,578억 순매도 전환하며 코스피 -5.01%·코스닥 -5.92% 급락. 고객예탁금 90조원 회복."
     },
     {
       "name": "채권",
-      "flow_usd_or_krw": "+$1.74B",
-      "flow_value": 1740000000,
+      "flow_usd_or_krw": "+$11.43B",
+      "flow_value": 11434000000,
       "flow_unit": "USD",
       "flow_label": "순유입",
-      "flow_period": "2026-11-18 주 미국 채권형 ETF 주간 순설정 (ICI 11/24 발표; 채권 뮤추얼펀드 포함 합산은 -$5.12B 순유출)",
-      "ytd_return": -0.4,
-      "ytd_return_label": "-0.4% (Bloomberg US Aggregate Bond Index, 2026-11-24)",
+      "flow_period": "2026-11-24 주 미국 채권형 ETF 주간 순설정 (ICI 12/1 발표; 뮤추얼펀드 포함 합산은 -$4.22B 순유출)",
+      "ytd_return": -0.66,
+      "ytd_return_label": "-0.66% (AGG 미국 종합채권 ETF, 2026-12-04)",
       "source_url": "https://www.ici.org/research/stats/etf_flows",
-      "note": "11/27 미 10년물 4.936%(주간 +2.4bp)·2년물 4.710%. 10월 근원 PCE 3.3% 상회로 12월 FOMC 25bp 인상 확률이 99~100% 반영되며 채권 지수 연중 마이너스(-0.4%) 권. 초단기물 ETF로만 자금이 몰리는 방어적 흐름 지속."
+      "note": "12/4 미 10년물 5.022%(주간 +8.6bp, 장중 5.076% 돌파 후 11월 비농업고용 -6,000명 쇼크로 하락)·2년물 4.86%대. 12/9 FOMC 25bp 인상 확률 93~96% 반영 속 단기·우량채 ETF 위주 유입."
     },
     {
       "name": "머니마켓",
-      "flow_usd_or_krw": "+$2.49B",
-      "flow_value": 2490000000,
+      "flow_usd_or_krw": "+$96.74B",
+      "flow_value": 96740000000,
       "flow_unit": "USD",
       "flow_label": "순유입",
-      "flow_period": "2026-11-18~24 미국 MMF 순유입 (총자산 $7.98조, ICI 11/25 발표)",
+      "flow_period": "2026-11-25~12-02 8일간 미국 MMF 순유입 (총자산 $8.08조 사상 최고 경신, ICI 12/3 발표)",
       "ytd_return": null,
-      "ytd_return_label": "잔고 사상 최대권 (이자형 자산)",
+      "ytd_return_label": "잔고 사상 최대 ($8.08조, 이자형 자산)",
       "source_url": "https://www.ici.org/research/stats/mmf",
-      "note": "미국 MMF 총자산 $7조9,789억(정부형 +$5.01B·프라임 -$2.25B). 국내 MMF는 11/25 기준 286.8조원(11/18 사상 최대 292.5조에서 소폭 감소, 법인 비중 93%)."
+      "note": "미국 MMF 총자산 $8조756억(정부형 +$93.11B·프라임 +$3.61B, 기관 +$93.33B 집중)으로 사상 최고치. 국내 MMF는 11/25 기준 286.8조원(법인 비중 93%, 11/18 292.5조 사상 최대권 유지)."
     },
     {
       "name": "금",
-      "flow_usd_or_krw": "-$2.15B",
-      "flow_value": -2149000000,
+      "flow_usd_or_krw": "-$1.09B",
+      "flow_value": -1085000000,
       "flow_unit": "USD",
       "flow_label": "순유출",
-      "flow_period": "2026-11-20 주 글로벌 금 ETF 순유출 (WGC·Investing.com, 6월 이후 최대 주간 유출·보유 4,247.3t)",
-      "ytd_return": -16.3,
-      "ytd_return_label": "-16.3% ($3,653.96, 2026-11-27 마감 / 11/25 저점 $3,426 대비 반등)",
-      "source_url": "https://www.investing.com/analysis/golds-215-billion-etf-exodus-highlights-the-cost-of-higher-rates-200692463",
-      "note": "11/25 장중 $3,426.48(2025-08 이후 최저)까지 밀린 뒤 11/27 $3,653.96으로 주간 +3.3~3.8% 반등. 북미(-$1.30B)·유럽(-$0.59B)·아시아(-$0.29B) 동반 유출이 있었으나 11/27 전후 소폭 유입(+$306M) 조짐. 중앙은행 YTD 매입 675t 유지."
+      "flow_period": "2026-11-27 주 글로벌 금 ETF 순유출 (WGC 11/30 발표·보유 4,240.3t; 유럽 +$550.7M 유입 전환 vs 북미 -$1.29B)",
+      "ytd_return": -13.0,
+      "ytd_return_label": "-13.0% ($3,794.36, 2026-12-04 현물 마감 / 주간 +3.88%)",
+      "source_url": "https://www.scrapmonster.com/news/gold/wgc-gold-prices-rebound-after-five-consecutive-weeks-of-losses-2026-12-1/100605",
+      "note": "12/4 미 고용 부진 후 $3,640대에서 $3,794.36으로 반등하며 2주 연속 주간 상승. 유럽 금 ETF가 순유입(+5.3t)으로 돌아섰고 중앙은행은 1~9월 675t·10월 40t(중국 24개월 연속) 순매수 지속."
     },
     {
       "name": "원자재",
-      "flow_usd_or_krw": "+$0.29B",
-      "flow_value": 289000000,
+      "flow_usd_or_krw": "-$3.08B",
+      "flow_value": -3080000000,
       "flow_unit": "USD",
-      "flow_label": "순유입",
-      "flow_period": "2026-11-18 주 미국 원자재·통화·선물 ETF 주간 순설정 (ICI 11/24 발표)",
-      "ytd_return": 20.0,
-      "ytd_return_label": "+20% 내외 (Bloomberg Commodity TR / 구리·유가 11/27 반등)",
-      "source_url": "https://think.ing.com/articles/the-commodities-feed-copper-and-gold-rebound-while-oil-extends-gains/",
-      "note": "LME 구리 $12,600/t 회복(7주 만에 주간 상승 전환), 브렌트유 $95.44~96.85(중동 정유·선박 리스크로 주간 +3.1~4.6%), WTI $83.08. S&P 500 소재 섹터도 11/27 주간 +7.88%로 전 섹터 1위."
+      "flow_label": "순유출",
+      "flow_period": "2026-11-24 주 미국 원자재·통화·선물 ETF 주간 순설정 (ICI 12/1 발표)",
+      "ytd_return": 21.0,
+      "ytd_return_label": "+21.0% (Bloomberg Commodity TR, 12/1 Saxo 기준)",
+      "source_url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026",
+      "note": "LME 구리 3개월물 $12,367.50/t(주간 +1%대 회복, 상하이 재고 30,003t로 급감), WTI $83.15(+0.08%)·브렌트유 $91.63(+0.87%). 호르무즈 주말 통항 '0' 여파로 유가 하방 경직."
     },
     {
       "name": "부동산",
@@ -89,42 +89,42 @@
       "flow_label": "순유출",
       "flow_period": "2026-Q3 서울 아파트 매매거래액 감소 (2분기 28.64조 → 3분기 14.59조, -49% 유지)",
       "ytd_return": 8.9,
-      "ytd_return_label": "+8.9% (서울 아파트 매매가, 2026-01~10 누계)",
-      "source_url": "https://www.hankookilbo.com/news/article/A2026112711200001318",
-      "note": "서울 아파트 매매 매물 8만3,087건(11/27, 아실)으로 전주(8만2,097건) 대비 +1.2%·8/3 대비 +37.5% 증가. 한국부동산원 11/23 기준 서울 주간 매매가 +0.01%(6주 연속 둔화·보합 초근접), 하락 자치구 7→9개구(강남3구+한강벨트 광진·영등포) 확대."
+      "ytd_return_label": "+8.9% (서울 아파트 매매가, 2026-01~10 누계 / 11월 5주 주간 -0.01% 하락 전환)",
+      "source_url": "https://www.yna.co.kr/view/AKR20261203094200003",
+      "note": "서울 아파트 매매 매물 8만3,482건(12/3, 아실)으로 전주(8만3,087건) 대비 +0.48% 증가. 한국부동산원 11/30 기준 서울 주간 매매가 -0.01%로 140주 만에 하락 전환(마용성 전원 약세·강남3구 하락 지속)."
     },
     {
       "name": "코인(비트코인·이더리움)",
-      "flow_usd_or_krw": "-$1.93B",
-      "flow_value": -1930000000,
+      "flow_usd_or_krw": "-$2.16B",
+      "flow_value": -2163700000,
       "flow_unit": "USD",
       "flow_label": "순유출",
-      "flow_period": "2026-11-23~27 미국 현물 ETF 주간 합산 (BTC -$1.643B · ETH -$0.287B, 8거래일 연속 유출)",
-      "ytd_return": -31.6,
-      "ytd_return_label": "BTC -31.6% ($59,858, 2026-11-27 마감 / 2025년 말 $87,508) · ETH 약 -42% ($1,661)",
-      "source_url": "https://www.coindaro.com/bitcoin-price-this-week-thanksgiving-23-27-november/",
-      "note": "미 증시 5.6% 급반등 속에서도 현물 ETF는 4거래일 연속 순유출(IBIT -$1.34B). 11월 BTC ETF 누적 순유출 -$5.78B. 스테이블코인 시총 $282.75B(11/28 DefiLlama, 전주 $282.5B 대비 소폭 반등해 급감세 진정)."
+      "flow_period": "2026-11-30~12-04 미국 현물 ETF 주간 합산 (BTC -$1.799B · ETH -$0.365B, IBIT -$1.54B·ETH 14일 연속 유출)",
+      "ytd_return": -50.6,
+      "ytd_return_label": "BTC -50.6% ($43,212, 2026-12-05 UTC / 2025년 말 $87,508) · ETH 약 -54% ($1,319)",
+      "source_url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+      "note": "NSA·개발진의 포스트양자 암호 경고와 IBIT 대규모 환매가 겹치며 BTC가 12/5 장중 $40,833(2024-01 이후 최저)까지 급락 후 $43,200대 반등. 스테이블코인 시총 $279.41B(12/5 DefiLlama, 1주 -$1.6B 재축소)."
     },
     {
       "name": "달러",
-      "flow_usd_or_krw": "+0.19% (주간, DXY 104.01)",
-      "flow_value": 0.19,
+      "flow_usd_or_krw": "+0.86% (주간, DXY 104.90)",
+      "flow_value": 0.86,
       "flow_unit": "%",
       "flow_label": "순유입",
-      "flow_period": "2026-11-23~27 주간 달러인덱스 변동 (5주 연속 상승, 22개월 최고권)",
-      "ytd_return": 5.8,
-      "ytd_return_label": "+5.79% (DXY 104.01, 2026-11-27 / 2025년 말 98.32)",
-      "source_url": "https://easymoneystudy.com/global-market-report-2026-11-27/",
-      "note": "달러는 자금 흐름 통계가 없어 가격 변동을 대체 지표로 씀. 12월 연준 인상 반영과 미 국채 10년물 4.936% 반등으로 DXY 104선 회복. 원·달러는 월말 네고·11/27 외국인 1.1조 순매수로 1,337.9원(주간 종가)→1,333.9원(주말 호가) 하락."
+      "flow_period": "2026-11-30~12-04 주간 달러인덱스 변동 (6주 연속 상승, 장중 105.12 돌파)",
+      "ytd_return": 6.7,
+      "ytd_return_label": "+6.69% (DXY 104.90, 2026-12-04 / 2025년 말 98.32)",
+      "source_url": "https://portfolio-terminal.com/blog/stock-market-week-in-review-december-4-2026",
+      "note": "달러는 자금 흐름 통계가 없어 가격 변동을 대체 지표로 씀. 12/9 FOMC 인상 경계로 DXY 105선 테스트 후 고용 부진으로 104.90 마감. 원·달러는 외국인 유입 속 장중 1,314.6원까지 내렸다가 1,322.7원(12/4 주간 종가) 마감."
     }
   ],
   "signals": [
     {
       "name": "하이일드·AI 크레딧 스프레드",
-      "value": "HY 372bp (11/24 FRED, 11/20 376bp 이후 4일 연속 350bp↑) · CCC 1,174bp(11/20 주 +91bp)",
+      "value": "HY 348bp (12/2 FRED, 11/25 377bp→5일 연속 축소) · CCC 1,353bp(12/1) · AI 데이터센터 +118bp(Reuters)",
       "direction": "대피",
-      "interpretation": "주식 반등 전까지 HY 스프레드가 나흘 연속 350bp를 웃돌며 올해 최대 주간 확대를 기록. 1997년 이후 베어마켓마다 크레딧이 주식보다 늦게 정점을 찍었으므로 아직 경계 구간(스트레스 450bp 미만이나 확장 중).",
-      "source_url": "https://research.financialoracle.com/credit-crossed-the-line-the-core-kept-climbing/"
+      "interpretation": "광의 HY 스프레드는 377bp에서 348bp로 닷새 연속 진정됐으나 여전히 8월 저점(260bp)보다 88bp 높고, AI 데이터센터 프로젝트 채권 스프레드(+118bp)와 등급 강등이 이어져 크레딧 경계는 남아 있음.",
+      "source_url": "https://aktiencheck.de/artikel/us-hochzinsanleihen-risikoaufschlag-bei-351-basispunkten-jahreshoch-bei-377-wie"
     },
     {
       "name": "펀드매니저 현금 비중 (BofA FMS)",
@@ -135,45 +135,45 @@
     },
     {
       "name": "머니마켓펀드(MMF) 잔액",
-      "value": "미국 $7.98조(11/24, +$2.49B) · 한국 286.8조(11/25, 사상 최대권)",
+      "value": "미국 $8.08조(12/2, 8일간 +$96.74B·사상 최고) · 한국 286.8조(11/25, 사상 최대권)",
       "direction": "매집",
-      "interpretation": "대기성 현금 실탄이 역대 최대 수준에서 빠지지 않고 유지. 미국 MMF도 2주 연속 유출 뒤 11/24 다시 순유입 전환.",
+      "interpretation": "기관 자금(+$93.33B)이 정부형 MMF로 대거 유입되며 미국 MMF가 사상 첫 8.08조 달러를 기록. 대기성 현금 실탄이 빠지지 않고 더 두터워진 상태.",
       "source_url": "https://www.ici.org/research/stats/mmf"
     },
     {
       "name": "수급 주체 (누가 받아내는가)",
-      "value": "코스피 주간 외국인 -1,972억(11/27 +1.13조 전환) · 기관 5일 연속 +2.48조 vs 개인 -4.0조",
+      "value": "코스피 주간 외국인 +4.63조(12/4 -9,578억 매도 전환) · 기관 -1.18조 · 개인 -7.89조 · 예탁금 90조 회복",
       "direction": "중립",
-      "interpretation": "지난주 개인만 받치던 분산 구조에서 벗어나 11/23~27 기관이 5일 연속 순매수하고 11/27 외국인도 1.13조 순매수로 돌아섬. 다만 11월 월간 외국인 순매도(-14.9조대) 추세가 완전히 꺾였는지는 다음 주 연속성 확인 필요.",
-      "source_url": "https://jinsbrief.com/3005/"
+      "interpretation": "월~목 외국인 대규모 유입에도 금요일 엔비디아 악재에 다시 1조 가까이 매도하며 지수가 5% 밀림. 추세적 외국인 복귀인지 단기 숏커버링인지 다음 주 FOMC 이후 확인 필요.",
+      "source_url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2501159"
     },
     {
       "name": "금·위험자산 동조 여부",
-      "value": "금 +3.3~3.8%(주간 $3,654) + S&P +5.60% 동반 반등 · 단 11/20 주 금 ETF -$2.15B 유출",
-      "direction": "대피",
-      "interpretation": "현금 확보성 동반 매도 직후 증시 반등과 함께 금·구리도 동반 반등(유동성 압박 일부 완화). 다만 11/20 주 금 ETF에서 $2.15B가 빠져나간 점은 아직 완전한 안전자산 회귀가 아님을 시사.",
-      "source_url": "https://www.investing.com/analysis/golds-215-billion-etf-exodus-highlights-the-cost-of-higher-rates-200692463"
+      "value": "금 +3.88%(주간 $3,794, 12/4 나스닥 -2.37% 속 +1.54% 반등) · 단 11/27 주 금 ETF -$1.09B(유럽 +$0.55B 전환)",
+      "direction": "중립",
+      "interpretation": "12/4 기술주 급락일에도 금이 역상관으로 오르며 유동성 압박형 동반 매도에서 벗어나는 조짐. 유럽 금 ETF도 순유입 전환했으나 북미 ETF 유출(-$1.29B)이 남아 있어 대피에서 중립으로 조정.",
+      "source_url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
     }
   ],
   "korea_property": {
-    "as_of": "2026-11-27",
+    "as_of": "2026-12-03",
     "listings": {
-      "seoul": 83087,
+      "seoul": 83482,
       "metro": null,
       "direction": "증가",
-      "note": "서울 아파트 매매 매물 8만3,087건(11/27, 아실) — 전주(11/19 8만2,097건) 대비 +1.2%, 8/3 세제개편안 때(6만409건) 대비 +37.5% 증가. 강남·한강벨트와 강북·외곽 전역으로 매물 적체 확산. 수도권 전체 공표치는 없어 null."
+      "note": "서울 아파트 매매 매물 8만3,482건(12/3, 아실) — 전주(11/27 8만3,087건) 대비 +0.48%, 전년 대비 +36.8% 증가. 강남3구 매물은 3만235건으로 전년 대비 +84.3%. 수도권 전체 공표치는 없어 null."
     },
     "price": {
-      "seoul_weekly": 0.01,
-      "metro_weekly": 0.1,
-      "note": "한국부동산원 주간 아파트 매매가격지수(11/23 기준, 11/26 발표): 서울 +0.01%(전주 +0.03%, 6주 연속 둔화·94주 연속 상승이나 보합 초근접), 수도권 +0.10%(경기 +0.17%·인천 +0.02%), 전국 +0.05%. 강남3구(송파 -0.50%·강남 -0.34%·서초 -0.30%)에 이어 한강벨트 광진·영등포 하락 전환으로 하락 자치구 9곳으로 확대. 전세는 서울 +0.14%·수도권 +0.14% 유지."
+      "seoul_weekly": -0.01,
+      "metro_weekly": 0.08,
+      "note": "한국부동산원 주간 아파트 매매가격지수(11/30 기준, 12/3 발표): 서울 -0.01%(전주 +0.01%, 140주 만에 하락 전환), 수도권 +0.08%(경기 +0.15%·인천 -0.02% 하락 전환), 전국 +0.03%. 강남3구(송파 -0.57%·강남 -0.35%·서초 -0.28%)와 마포(-0.01%)·용산(-0.02%)·성동(-0.05%) 모두 약세. 전세는 서울 +0.09%·수도권 +0.12% 유지."
     },
     "jeonse_ratio": 68.9,
     "source_urls": [
-      "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?bbsId=1154&mi=9565&nttSn=118395",
-      "https://www.yna.co.kr/view/AKR20261126092700003",
-      "https://www.hankookilbo.com/news/article/A2026112711200001318",
-      "https://www.mt.co.kr/estate/2026/11/29/2026112716524393110"
+      "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&nttSn=118486",
+      "https://www.yna.co.kr/view/AKR20261203094200003",
+      "https://www.mk.co.kr/news/economy/12224900",
+      "https://www.newsis.com/view/NISX20261202_0003892969"
     ]
   },
   "history": [
@@ -685,6 +685,184 @@
           "https://www.yna.co.kr/view/AKR20261126092700003",
           "https://www.hankookilbo.com/news/article/A2026112711200001318",
           "https://www.mt.co.kr/estate/2026/11/29/2026112716524393110"
+        ]
+      }
+    },
+    {
+      "as_of": "2026-12-06",
+      "regime": {
+        "label": "조정",
+        "note": "S&P 500은 12/4 7,297.07(-0.01% 주간)로 10/6 기록 종가(7,818.93) 대비 여전히 -6.67% 조정 구간(-5~-15%) 유지. 코스피는 5,241.55(+6.63% 주간)로 반등했으나 12/4 하루 -5.01% 급락. HY 스프레드는 348bp(12/2)로 진정됐으나 MMF가 $8.08조로 사상 최고치를 경신했고 비트코인이 $43,212까지 급락해 위험회피 잔존.",
+        "verdict": "조정",
+        "reason": "S&P 500이 10/6 고점 대비 -6.67%로 조정 구간을 벗어나지 못했고, MMF $8.08조 사상 최고 경신 및 크립토 급락으로 추세 전환 미확인",
+        "basis_date": "2026-12-05"
+      },
+      "assets": [
+        {
+          "name": "미국주식",
+          "flow_usd_or_krw": "+$9.96B",
+          "flow_value": 9959000000,
+          "flow_unit": "USD",
+          "flow_label": "순유입",
+          "flow_period": "2026-11-24 주 미국 주식형 ETF 주간 순설정 (ICI 12/1 발표; TD Securities 11월 월간 합산 +$177.6B)",
+          "ytd_return": 6.4,
+          "ytd_return_label": "+6.40% (S&P 500 7,297.07, 2026-12-04)",
+          "source_url": "https://www.ici.org/research/stats/etf_flows",
+          "note": "11/30~12/4 주간 S&P 500 -0.01%·나스닥 +0.24%(24,186.78, YTD +4.07%)·다우 -0.03%(50,760.79). 목요일까지 반등했으나 12/4 엔비디아 10-Q 지연 보도로 -7.81% 급락하며 주간 상승분 반납. VIX 21.67."
+        },
+        {
+          "name": "한국주식",
+          "flow_usd_or_krw": "+4.63조원",
+          "flow_value": 4633100000000,
+          "flow_unit": "KRW",
+          "flow_label": "순유입",
+          "flow_period": "2026-11-30~12-04 코스피 외국인 주간 순매수 (한국거래소; 기관 -1조1,786억·개인 -7조8,932억·기타법인 +4조4,969억)",
+          "ytd_return": 21.6,
+          "ytd_return_label": "+21.62% (코스피 5,241.55, 2026-12-04 / 1월 2일 4,309.63 대비)",
+          "source_url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2501159",
+          "note": "코스피 주간 +6.63%(코스닥 +0.34%, 711.39). 외국인이 월~목 나흘간 대거 순매수했으나 12/4 하루 -9,578억 순매도 전환하며 코스피 -5.01%·코스닥 -5.92% 급락. 고객예탁금 90조원 회복."
+        },
+        {
+          "name": "채권",
+          "flow_usd_or_krw": "+$11.43B",
+          "flow_value": 11434000000,
+          "flow_unit": "USD",
+          "flow_label": "순유입",
+          "flow_period": "2026-11-24 주 미국 채권형 ETF 주간 순설정 (ICI 12/1 발표; 뮤추얼펀드 포함 합산은 -$4.22B 순유출)",
+          "ytd_return": -0.66,
+          "ytd_return_label": "-0.66% (AGG 미국 종합채권 ETF, 2026-12-04)",
+          "source_url": "https://www.ici.org/research/stats/etf_flows",
+          "note": "12/4 미 10년물 5.022%(주간 +8.6bp, 장중 5.076% 돌파 후 11월 비농업고용 -6,000명 쇼크로 하락)·2년물 4.86%대. 12/9 FOMC 25bp 인상 확률 93~96% 반영 속 단기·우량채 ETF 위주 유입."
+        },
+        {
+          "name": "머니마켓",
+          "flow_usd_or_krw": "+$96.74B",
+          "flow_value": 96740000000,
+          "flow_unit": "USD",
+          "flow_label": "순유입",
+          "flow_period": "2026-11-25~12-02 8일간 미국 MMF 순유입 (총자산 $8.08조 사상 최고 경신, ICI 12/3 발표)",
+          "ytd_return": null,
+          "ytd_return_label": "잔고 사상 최대 ($8.08조, 이자형 자산)",
+          "source_url": "https://www.ici.org/research/stats/mmf",
+          "note": "미국 MMF 총자산 $8조756억(정부형 +$93.11B·프라임 +$3.61B, 기관 +$93.33B 집중)으로 사상 최고치. 국내 MMF는 11/25 기준 286.8조원(법인 비중 93%, 11/18 292.5조 사상 최대권 유지)."
+        },
+        {
+          "name": "금",
+          "flow_usd_or_krw": "-$1.09B",
+          "flow_value": -1085000000,
+          "flow_unit": "USD",
+          "flow_label": "순유출",
+          "flow_period": "2026-11-27 주 글로벌 금 ETF 순유출 (WGC 11/30 발표·보유 4,240.3t; 유럽 +$550.7M 유입 전환 vs 북미 -$1.29B)",
+          "ytd_return": -13.0,
+          "ytd_return_label": "-13.0% ($3,794.36, 2026-12-04 현물 마감 / 주간 +3.88%)",
+          "source_url": "https://www.scrapmonster.com/news/gold/wgc-gold-prices-rebound-after-five-consecutive-weeks-of-losses-2026-12-1/100605",
+          "note": "12/4 미 고용 부진 후 $3,640대에서 $3,794.36으로 반등하며 2주 연속 주간 상승. 유럽 금 ETF가 순유입(+5.3t)으로 돌아섰고 중앙은행은 1~9월 675t·10월 40t(중국 24개월 연속) 순매수 지속."
+        },
+        {
+          "name": "원자재",
+          "flow_usd_or_krw": "-$3.08B",
+          "flow_value": -3080000000,
+          "flow_unit": "USD",
+          "flow_label": "순유출",
+          "flow_period": "2026-11-24 주 미국 원자재·통화·선물 ETF 주간 순설정 (ICI 12/1 발표)",
+          "ytd_return": 21.0,
+          "ytd_return_label": "+21.0% (Bloomberg Commodity TR, 12/1 Saxo 기준)",
+          "source_url": "https://www.home.saxo/en-sg/content/articles/macro/market-quick-take---alphabet-lifts-the-nasdaq-as-kospi-extends-its-rally---1-december-2026-01122026",
+          "note": "LME 구리 3개월물 $12,367.50/t(주간 +1%대 회복, 상하이 재고 30,003t로 급감), WTI $83.15(+0.08%)·브렌트유 $91.63(+0.87%). 호르무즈 주말 통항 '0' 여파로 유가 하방 경직."
+        },
+        {
+          "name": "부동산",
+          "flow_usd_or_krw": "-14.5조원",
+          "flow_value": -14500000000000,
+          "flow_unit": "KRW",
+          "flow_label": "순유출",
+          "flow_period": "2026-Q3 서울 아파트 매매거래액 감소 (2분기 28.64조 → 3분기 14.59조, -49% 유지)",
+          "ytd_return": 8.9,
+          "ytd_return_label": "+8.9% (서울 아파트 매매가, 2026-01~10 누계 / 11월 5주 주간 -0.01% 하락 전환)",
+          "source_url": "https://www.yna.co.kr/view/AKR20261203094200003",
+          "note": "서울 아파트 매매 매물 8만3,482건(12/3, 아실)으로 전주(8만3,087건) 대비 +0.48% 증가. 한국부동산원 11/30 기준 서울 주간 매매가 -0.01%로 140주 만에 하락 전환(마용성 전원 약세·강남3구 하락 지속)."
+        },
+        {
+          "name": "코인(비트코인·이더리움)",
+          "flow_usd_or_krw": "-$2.16B",
+          "flow_value": -2163700000,
+          "flow_unit": "USD",
+          "flow_label": "순유출",
+          "flow_period": "2026-11-30~12-04 미국 현물 ETF 주간 합산 (BTC -$1.799B · ETH -$0.365B, IBIT -$1.54B·ETH 14일 연속 유출)",
+          "ytd_return": -50.6,
+          "ytd_return_label": "BTC -50.6% ($43,212, 2026-12-05 UTC / 2025년 말 $87,508) · ETH 약 -54% ($1,319)",
+          "source_url": "https://crypto.news/bitcoin-etf-outflows-december-4-2026/",
+          "note": "NSA·개발진의 포스트양자 암호 경고와 IBIT 대규모 환매가 겹치며 BTC가 12/5 장중 $40,833(2024-01 이후 최저)까지 급락 후 $43,200대 반등. 스테이블코인 시총 $279.41B(12/5 DefiLlama, 1주 -$1.6B 재축소)."
+        },
+        {
+          "name": "달러",
+          "flow_usd_or_krw": "+0.86% (주간, DXY 104.90)",
+          "flow_value": 0.86,
+          "flow_unit": "%",
+          "flow_label": "순유입",
+          "flow_period": "2026-11-30~12-04 주간 달러인덱스 변동 (6주 연속 상승, 장중 105.12 돌파)",
+          "ytd_return": 6.7,
+          "ytd_return_label": "+6.69% (DXY 104.90, 2026-12-04 / 2025년 말 98.32)",
+          "source_url": "https://portfolio-terminal.com/blog/stock-market-week-in-review-december-4-2026",
+          "note": "달러는 자금 흐름 통계가 없어 가격 변동을 대체 지표로 씀. 12/9 FOMC 인상 경계로 DXY 105선 테스트 후 고용 부진으로 104.90 마감. 원·달러는 외국인 유입 속 장중 1,314.6원까지 내렸다가 1,322.7원(12/4 주간 종가) 마감."
+        }
+      ],
+      "signals": [
+        {
+          "name": "하이일드·AI 크레딧 스프레드",
+          "value": "HY 348bp (12/2 FRED, 11/25 377bp→5일 연속 축소) · CCC 1,353bp(12/1) · AI 데이터센터 +118bp(Reuters)",
+          "direction": "대피",
+          "interpretation": "광의 HY 스프레드는 377bp에서 348bp로 닷새 연속 진정됐으나 여전히 8월 저점(260bp)보다 88bp 높고, AI 데이터센터 프로젝트 채권 스프레드(+118bp)와 등급 강등이 이어져 크레딧 경계는 남아 있음.",
+          "source_url": "https://aktiencheck.de/artikel/us-hochzinsanleihen-risikoaufschlag-bei-351-basispunkten-jahreshoch-bei-377-wie"
+        },
+        {
+          "name": "펀드매니저 현금 비중 (BofA FMS)",
+          "value": "현금 3.6% (11월 월간 조사, 10월 3.9%) · 글로벌 주식 OW +41% · 채권 UW -23%",
+          "direction": "중립",
+          "interpretation": "월간 조사라 이번 주 변동은 미반영. 현금 비중이 여전히 낮아 바닥 신호(현금 5% 이상·주식 언더웨이트)와는 거리가 있음.",
+          "source_url": "https://atranicapital.substack.com/p/november-2026-bank-of-america-global"
+        },
+        {
+          "name": "머니마켓펀드(MMF) 잔액",
+          "value": "미국 $8.08조(12/2, 8일간 +$96.74B·사상 최고) · 한국 286.8조(11/25, 사상 최대권)",
+          "direction": "매집",
+          "interpretation": "기관 자금(+$93.33B)이 정부형 MMF로 대거 유입되며 미국 MMF가 사상 첫 8.08조 달러를 기록. 대기성 현금 실탄이 빠지지 않고 더 두터워진 상태.",
+          "source_url": "https://www.ici.org/research/stats/mmf"
+        },
+        {
+          "name": "수급 주체 (누가 받아내는가)",
+          "value": "코스피 주간 외국인 +4.63조(12/4 -9,578억 매도 전환) · 기관 -1.18조 · 개인 -7.89조 · 예탁금 90조 회복",
+          "direction": "중립",
+          "interpretation": "월~목 외국인 대규모 유입에도 금요일 엔비디아 악재에 다시 1조 가까이 매도하며 지수가 5% 밀림. 추세적 외국인 복귀인지 단기 숏커버링인지 다음 주 FOMC 이후 확인 필요.",
+          "source_url": "https://www.enewstoday.co.kr/news/articleView.html?idxno=2501159"
+        },
+        {
+          "name": "금·위험자산 동조 여부",
+          "value": "금 +3.88%(주간 $3,794, 12/4 나스닥 -2.37% 속 +1.54% 반등) · 단 11/27 주 금 ETF -$1.09B(유럽 +$0.55B 전환)",
+          "direction": "중립",
+          "interpretation": "12/4 기술주 급락일에도 금이 역상관으로 오르며 유동성 압박형 동반 매도에서 벗어나는 조짐. 유럽 금 ETF도 순유입 전환했으나 북미 ETF 유출(-$1.29B)이 남아 있어 대피에서 중립으로 조정.",
+          "source_url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+        }
+      ],
+      "korea_property": {
+        "as_of": "2026-12-03",
+        "listings": {
+          "seoul": 83482,
+          "metro": null,
+          "direction": "증가",
+          "note": "서울 아파트 매매 매물 8만3,482건(12/3, 아실) — 전주(11/27 8만3,087건) 대비 +0.48%, 전년 대비 +36.8% 증가. 강남3구 매물은 3만235건으로 전년 대비 +84.3%. 수도권 전체 공표치는 없어 null."
+        },
+        "price": {
+          "seoul_weekly": -0.01,
+          "metro_weekly": 0.08,
+          "note": "한국부동산원 주간 아파트 매매가격지수(11/30 기준, 12/3 발표): 서울 -0.01%(전주 +0.01%, 140주 만에 하락 전환), 수도권 +0.08%(경기 +0.15%·인천 -0.02% 하락 전환), 전국 +0.03%. 강남3구(송파 -0.57%·강남 -0.35%·서초 -0.28%)와 마포(-0.01%)·용산(-0.02%)·성동(-0.05%) 모두 약세. 전세는 서울 +0.09%·수도권 +0.12% 유지."
+        },
+        "jeonse_ratio": 68.9,
+        "source_urls": [
+          "https://www.reb.or.kr/reb/na/ntt/selectNttInfo.do?mi=9565&nttSn=118486",
+          "https://www.yna.co.kr/view/AKR20261203094200003",
+          "https://www.mk.co.kr/news/economy/12224900",
+          "https://www.newsis.com/view/NISX20261202_0003892969"
         ]
       }
     }
